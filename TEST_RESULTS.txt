@@ -1,0 +1,8 @@
+.......                                                                  [100%]
+7 passed in 2.89s
+Python compile: passed.
+JavaScript syntax: passed.
+Live Uvicorn /health request: HTTP 200.
+Chromium browser smoke: blocked by administrator URL policy (ERR_BLOCKED_BY_ADMINISTRATOR). Not passed.
+Docker build and actual public deployment: not tested; Docker and authorized cloud account unavailable.
+Live Gemini: not tested; mock provider tested successfully.

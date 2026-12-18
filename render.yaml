@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: careerbridge-ai
+    runtime: docker
+    plan: starter
+    healthCheckPath: /health
+    envVars:
+      - key: COOKIE_SECURE
+        value: '1'
+      - key: DATABASE_PATH
+        value: /app/data/careerbridge.sqlite3
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GEMINI_MODEL
+        value: gemini-2.5-flash
+    disk:
+      name: careerbridge-data
+      mountPath: /app/data
+      sizeGB: 1
